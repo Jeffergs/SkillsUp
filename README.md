@@ -38,6 +38,8 @@ A FIAP propôs soluções para **repensar o futuro do trabalho**, com foco em:
 - 🔹 IA como parceira estratégica  
 - 🔹 Novas formas de colaboração e carreira
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
 
 ## 🎯 Escolha do tema  
@@ -52,6 +54,8 @@ A FIAP propôs soluções para **repensar o futuro do trabalho**, com foco em:
 
 > *Existe uma desconexão entre demanda de habilidades e oportunidades de desenvolvimento.*
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
 
 ## 🌐 Solução Proposta — SkillsUp
@@ -65,12 +69,16 @@ A FIAP propôs soluções para **repensar o futuro do trabalho**, com foco em:
 - 🏆 Transforma aprendizado em capital social  
 - 🔗 Cria comunidades de crescimento conjunto
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
 ## 💻 Tecnologias utilizadas
 - 📄 HTML 5 para estruturar o conteúdo do site
 - 🎨 CSS 3 para personalizar alguns componentes do site e ajustes de responsividade
 - 🧩 Bootstrap 5.3 (framework CSS) para fazer a base da aparência e responsividade
 - 🧠 JavaScript para fazer a interatividade e dar dinamismo as páginas
+
+⬆️ [Voltar ao índice](#indice)
 
 ---
 
@@ -109,6 +117,8 @@ A FIAP propôs soluções para **repensar o futuro do trabalho**, com foco em:
 - Feedback via animação Lottie  
 - Proteção de ações: login obrigatório
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
 
 ## 🔄 Fluxos de Usuário
@@ -123,6 +133,8 @@ A FIAP propôs soluções para **repensar o futuro do trabalho**, com foco em:
 3. **Tutor: Oferecer Aula → Publicar → Receber Agendamentos**  
    - Entrar em “Oferecer Aula” → preencher formulário → publicar → dashboard atualizado
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
 
 ## 🎨 UX & Componentes Interativos
@@ -133,6 +145,8 @@ A FIAP propôs soluções para **repensar o futuro do trabalho**, com foco em:
 - Modais com Lottie para feedbacks  
 - Animações suaves de entrada e transição
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
 
 ## ♿ Acessibilidade & Integrações
@@ -141,11 +155,11 @@ A FIAP propôs soluções para **repensar o futuro do trabalho**, com foco em:
 - **UserWay**: widget de acessibilidade  
 - **Lottie**: animações para feedback de ações
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
 
-
 ## 👥 Equipe
-
 
 <div align="center">
 
@@ -154,3 +168,5 @@ A FIAP propôs soluções para **repensar o futuro do trabalho**, com foco em:
 | [![Jefferson Gomes](https://img.shields.io/badge/Jefferson_Gomes-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jeffergs) | [![André Melo](https://img.shields.io/badge/André_Melo-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andrefxm) | [![Natália Lugão](https://img.shields.io/badge/Natália_Lugão-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nalugao) | [![Gabriel Soares](https://img.shields.io/badge/Gabriel_Soares-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GabrielSiSo) | [![Sophia Coelho](https://img.shields.io/badge/Sophia_Coelho-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sophia-Coelho)  
 [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jefferson-g-silva/) | [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andr%C3%A9-melo-44b333a5/) | [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/natalia-lugao/) | [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-soares-1a63712bb/) | [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sophia-heringer/) |
 </div>
+
+⬆️ [Voltar ao índice](#indice)
