@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1 style="background:linear-gradient(90deg,#6a1b9a,#f57c00);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">🌟 SkillsUp — Plataforma Colaborativa de Aprendizagem</h1>
+<h1 style="background:linear-gradient(90deg,#6a1b9a,#f57c00);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">🌟 SkillsUp - Plataforma Colaborativa de Aprendizagem</h1>
 
 <p>🎥 <strong>Pitch (3 min):</strong> <a href="https://www.youtube.com/watch?v=1y66SGXUl3o" style="color:#f57c00;">Assista aqui</a></p>
 <p>📌 <strong>Prazo Total do Projeto:</strong> <span style="color:#0288d1;">13 dias</span></p>
@@ -18,7 +18,7 @@
 
 1. [💡 Descrição do desafio](#-Descrição-do-desafio)  
 2. [🎯 Escolha do tema](#-Escolha-do-tema)  
-3. [🌐 Solução proposta — SkillsUp](#-Solução-proposta--skillsup)
+3. [🌐 Solução proposta - SkillsUp](#-Solução-proposta--skillsup)
 4. [💻 Tecnologias utilizadas](#-Tecnologias-utilizadas) 
 5. [⚡ Funcionalidades principais](#-Funcionalidades-principais)  
 6. [🔄 Fluxos de usuário](#-Fluxos-de-usuário)  
